@@ -17,42 +17,53 @@ description: Artificial Intelligence in Medicine II
 
 ## Overview
 
-The term project is an exciting opportunity for you to work in small groups and explore an area of biomedical AI. This project is designed to foster creativity, collaboration, and critical thinking while allowing you to apply the AI methods and concepts you’re learning in class to a real-world challenge. We hope this will be an engaging and rewarding process as you work together to develop your ideas.
+The term project is an exciting opportunity for you to work in small groups and explore an area of AI that you believe could have a major impact on healthcare. This project is designed to foster creativity, collaboration, and critical thinking while allowing you to apply the AI methodologies and concepts you’re learning in class to a real-world challenge. We hope this will be an engaging and rewarding process as you work together to develop your ideas.
 
 - **BMIF 203:** Work in groups of 1-2 students. For exceptions, contact the Course Instructor.  
 - **BMI 702:** Work in groups of 2-3 students. For exceptions, contact the Course Instructor.  
 
-## Project Proposal and Peer Review Process (10% of the Total Grade, Weeks 4-5)
+## Project Components 
 
-### Week 4 (5% of the Total Grade)
-{:.no_toc}
+The project will be evaluated based on several key components, each designed to assess different aspects of your research and presentation skills. Here’s a breakdown of the major deliverables and their respective weightings toward your final grade:
+- Project Proposal: 10%
+- Mid-Term Project Report & Presentation: 15%
+- Final Project Report & Presentation: 40%
+- Weekly Github Commits: 12%
+
+### Project Proposal (10% of the Total Grade, Week 4)
 
 By the end of Week 4, your group will submit a 2-page project proposal that outlines your chosen research topic, any relevant background, and its potential to impact healthcare using AI. Don’t worry if you’re still working out some details—that’s what this stage is for! Your proposal should present a clear research question or problem, along with your planned approach and any initial thoughts on how AI can be applied to address it.
 
-Once the proposals are submitted, they will be anonymized and distributed among your peers for review. Each student will be responsible for reviewing two anonymized proposals. We’ll model this review process after the criteria used for journal article reviews, so you’ll be asked to provide thoughtful, constructive feedback that encourages improvement and deeper exploration. You may suggest additional questions for the group to consider or point them to relevant resources and references to guide their project development.
+### Mid-Term Project Report & Presentation (15% of the Total Grade, Week 8)
 
-The feedback process is a crucial part of learning how to think critically about research, both your own and others. Your reviews should focus on supporting your classmates in refining their ideas in a respectful and thoughtful way. The aim here is to create a positive, collaborative environment where we can all learn from one another.
+Midway through the semester, your group will give a midterm project 
+presentation and submit a report to showcase your progress. This is your 
+chance to share your 
+initial findings, challenges, and next steps, while receiving valuable 
+feedback from your peers and instructors. Presentations will be informal and 
+aimed at helping you progress with your project—so don’t worry if you’re not 
+fully finished yet! We’ll use this session to troubleshoot any difficulties 
+you’re encountering and provide pointers to help guide you through the 
+second half of the project. 
 
-### Week 5 (5% of the Total Grade)
-{:.no_toc}
+### Final Project Report & Presentation (40% of the Total Grade, Week 13)
 
-After all reviews are collected, we will anonymize and consolidate the 
-feedback before returning it to your group. You’ll then have the chance to 
-decide how you want to address the feedback in your final proposal 
-submission, due during Week 5. You’re free to implement the suggestions from 
-your peers or proceed with your original plan, but either way, this process is meant to help you think more deeply about your project’s direction.
+In the final weeks of the course, you’ll present your completed project in a presentation, followed by a Q&A session. This is your chance to showcase the research and insights you’ve developed throughout the semester.
 
-## Mid-Term Project Presentations (10% of the Total Grade, Week 8)
-
-Midway through the semester, your group will give a midterm project presentation to showcase your progress. This is your chance to share your initial findings, challenges, and next steps, while receiving valuable feedback from your peers and instructors. Presentations will be informal and aimed at helping you progress with your project—so don’t worry if you’re not fully finished yet! We’ll use this session to troubleshoot any difficulties you’re encountering and provide pointers to help guide you through the second half of the project.
-
-## Final Project Presentations and Report (63% of the Total Grade, Week 13)
-
-In the final weeks of the course, you’ll present your completed project in a 10-minute presentation, followed by a 5-minute Q&A session. This is your chance to showcase the research and insights you’ve developed throughout the semester.
-
-Additionally, you’ll submit a written [NeurIPS-style report](https://neurips.cc/Conferences/2024/CallForPapers) detailing your research question, methods, results, and conclusions. We’re setting high standards for this report because we believe in your potential to rise to the challenge. This is a wonderful dress rehearsal for the moment when you’ll need to submit your own research in the future. The report should follow the structure of a formal scientific article, including an abstract, introduction, methodology, results, discussion, and conclusion. There’s no page limit, but we encourage you to be thorough and concise in your exploration and articulation of your findings.
+Additionally, you’ll submit a written detailing your research question, methods, results, and conclusions. We’re setting high standards for this report because we believe in your potential to rise to the challenge. This is a wonderful dress rehearsal for the moment when you’ll need to submit your own research in the future. The report should follow the structure of a formal scientific article, including an abstract, introduction, methodology, results, discussion, and conclusion. There’s no page limit, but we encourage you to be thorough and concise in your exploration and articulation of your findings.
 
 The final presentations and reports are meant to celebrate the hard work you’ve done and prepare you for the professional standards you’ll encounter in your academic career.
+
+### Weekly Github Commits (12% of the Total Grade, Weeks 2-13)
+
+To ensure steady progress on your project, each group is required to make weekly commits to a shared GitHub repository from Week 2 through Week 12. These commits should include updates on your code, data analysis, and any other relevant materials related to your project. Regular commits will help you stay organized, document your workflow, and allow instructors to monitor your progress throughout the semester.
+
+## Overleaf Template 
+
+This year we have provided you with an Overleaf Template to guide you in 
+your writing process. In it you will find tex files for the proposal, 
+midterm report, and the final report. You can copy it into your account 
+using this link: [Overleaf Project Link](https://www.overleaf.com/project/69441469f368efcf6e2f68be).
 
 ## What We Hope You’ll Gain
 
@@ -60,84 +71,7 @@ We hope this project will give you a sense of ownership over your learning and t
 
 Remember, this project is about learning and growth, so don’t be afraid to explore new ideas, make mistakes, and ask for help when needed. We’re excited to see where your creativity and hard work will take you!
 
-## Project Milestones
 
-### 1. Project Proposal (Due Week 4, with Edits in Week 5)
-
-Your project proposal is an essential first step in outlining your research plan and preparing for the term project. It should include:
-* Hypothesis or Research Question: Clearly define the research question or hypothesis your project will investigate.
-* Background Research: Summarize relevant studies or literature that supports your project idea and provides context.
-* Dataset: Identify the dataset(s) you plan to use. Explain how it is suitable for your research question.
-* Baseline Model: Select a baseline model that will serve as the starting point for comparison (e.g., a commonly used AI model in healthcare).
-* Proposed Methodology: Outline the techniques or models you plan to implement and describe why they are appropriate for your project.
-* Resources: List any tools, software, or compute resources you will need to complete your project.
-* Challenges and Contingency Plans: Describe potential challenges or difficulties you might face (use a softer term like “hurdles” or “areas of uncertainty”) and include a contingency plan to address these.
-
-This proposal will set the foundation for your project and will be reviewed by your peers for feedback.
-
-### 2. Midterm Presentation (Due Week 8)
-
-The midterm presentation is a checkpoint to assess progress and receive feedback. Focus on communicating your problem clearly and presenting your current work. The presentation should include:
-* Problem Statement and Background: Reiterate the problem you're addressing and its significance in healthcare. Provide a quick summary of your background research.
-* Methodology: Explain the approach you're using to solve the problem, even if it’s still evolving.
-* Baseline Results: Share any preliminary results you have from the baseline model, along with initial observations.
-* Challenges and Proposed Solutions: Outline any hurdles or limitations you’re facing. Provide possible solutions you are considering to address these issues.
-* Singular Ask for Feedback: Pose one specific question or challenge you want feedback on from the class. This could be related to methodology, data, model choice, etc.
-
-This presentation is an opportunity to gather input and fine-tune your project direction before finalizing your work.
-
-### 3. Final Report and Presentation (Due Week 13)
-
-The final report should be written in the style of a [NeurIPS conference paper](https://neurips.cc/Conferences/2024/CallForPapers), adhering to high academic standards. It must include:
-* Introduction: Provide a clear and concise overview of your research question and its importance in healthcare AI.
-* Background: Summarize the literature and context that support your research.
-* Methods: Describe in detail the models and techniques you implemented, with explanations of their appropriateness for your problem.
-* Results: Present the results of your experiments, including figures, tables, and performance metrics.
-* Discussion: Analyze the implications of your results, including limitations and potential improvements.
-* Conclusion: Summarize the key findings and suggest next steps for future research.
-
-Your final presentation should be equivalent to a conference presentation. It should include clear visuals, be engaging, and succinctly cover your entire project from start to finish. You’ll have 10 minutes to present, followed by 5 minutes for questions.
-
-
-## What to Submit 
-
-### Proposal Submission Guidelines (Due Week 4)
-
-This is your opportunity to present a clear and concise research plan while adhering to professional standards. Here are the formatting details:
-
-* Length: The proposal should be no more than 2 pages, single-spaced, with 1" margins, and size 12 font (preferably Times New Roman or Arial). A third page is allowed for figures and tables. Unlimited space for references.
-
-* Sections to Include:
-	- Title: Clearly state the title of your project at the top of the page.
-	- Hypothesis/Research Question: Clearly articulate the research question or hypothesis you will explore.
-	- Background/Significance: Provide context and justification for your research, explaining its importance to healthcare and AI.
-	- Dataset: Identify the dataset you will use and briefly explain its appropriateness for your project.
-	- Baseline Model: Indicate the baseline model you will use for comparison.
-	- Proposed Methodology: Detail the techniques or models you plan to implement and why they are suitable for addressing the research question.
-	- Resources: List the tools, software, and computational resources you will need.
-	- Challenges/Contingency Plans: Identify potential challenges (e.g., data limitations, model performance issues) and your plan to overcome them.
-	- References: References are not included in the page limit and should be placed at the end of the proposal, following a standard citation format (e.g., APA or IEEE).
-
-This format will help ensure that your proposal is both professional and well-organized, allowing you to communicate your ideas effectively within the constraints provided.
-
-### Final Report Submission Guidelines (Due Week 13)
-
-Your final report should follow the NeurIPS style guide. While there is no page limit, we encourage you to be thorough yet concise. Here are the key formatting details:
-
-* Style: Use the official NeurIPS style guide ([templates are available on the NeurIPS website]((https://neurips.cc/Conferences/2024/CallForPapers))) for formatting your final report. This includes formatting for headings, figures, tables, equations, and references.
-
-* Sections to Include:
-	- Title: The title of your project.
-	- Abstract: A brief summary of the research question, methodology, results, and conclusions (250 words max).
-	- Introduction: Provide an overview of the research question, the significance of the problem, and the objectives of your project.
-	- Background: Summarize relevant literature and prior work in AI and healthcare that supports your research.
-	- Methods: Describe the models, techniques, and experiments conducted. Be specific about how the dataset was processed, the architecture of your models, and the evaluation metrics used.
-	- Results: Present the outcomes of your experiments, using tables and figures to visualize data and findings.
-	- Discussion: Analyze the results, addressing any limitations, challenges, and possible improvements.
-	- Conclusion: Summarize the key findings and their implications for healthcare, and suggest directions for future work.
-	- References: Include a comprehensive list of all sources cited in your report.
-
-You are encouraged to aim for clarity, technical precision, and high-quality visuals to support your findings. This will also prepare you for potential future submissions. 
 
 ## Additional Credit Opportunity: Blog Post or Open-Source Contribution
 
@@ -337,23 +271,3 @@ Additionally, we provide a selection of project ideas to spark inspiration. **Pl
 
 - **Molecular search engines**: Design molecular search engines for efficient retrieval of molecular information across large datasets. (Contact: [Marinka Zitnik](../staff)) 
 
-
-- **Benchmarking foundation models for perturbation prediction**: Evaluate genomic foundation models for predicting outcomes of molecular and genetic perturbations using bulk and single-cell transcriptomics datasets.  (Contact: [Yepeng Huang](../staff))
-
-- **Multimodal integration for drug response prediction**: Develop deep learning pipelines to integrate multimodal molecular data for drug response prediction and drug repurposing.  (Contact: [Yepeng Huang](../staff))
-
-- **Knowledge graphs for perturbation modeling**: Integrate biomedical knowledge graphs with perturbation response prediction methods.  (Contact: [Yepeng Huang](../staff))
-
-- **Systematic evaluation of drug targets using transcriptomics and dependency datasets**: Use AI to match genetic perturbations with compound-induced phenotypes to study on-target and off-target effects of drugs.  (Contact: [Yepeng Huang](../staff))
-
-
-- **Protein design with EVO and ESM3**: Use generative models like EVO and ESM3 to design novel protein sequences tailored to specific applications, followed by machine learning-based validation, including property prediction and interaction validation with docking models.  (Contact: [Yasha Ektefaie](../staff))
-
-- **Improving protein language models**: Investigate the role of sequence similarity and variation in improving PLM performance, evaluate thresholds for optimal improvement, and model systematic approaches to quantify these factors for downstream tasks.  (Contact: [Yasha Ektefaie](../staff))
-
-- **Investigating the “hardness” of biological problems**: Develop a framework to classify and evaluate the computational "hardness" of biological problems, validate classifications with computational evidence, and challenge anthropocentric notions of problem difficulty.  (Contact: [Yasha Ektefaie](../staff))
-
-
-- **haplotype variant effect prediction with genomic language models**: Explore whether genomic language model predictions for haplotypes align with ClinVar pathogenicity classifications by aggregating predictions, systematically comparing with ClinVar, and analyzing discrepancies to uncover clinically relevant patterns.  (Contact: [Courtney A Shearer](../staff))
-
-- **Protein language model mutability as a predictor for clinical variant effects**: Investigate whether mutability profiles from protein language models correlate with ClinVar mutation impacts by mapping position-specific mutability scores to clinical variants and analyzing statistical relationships, potentially contributing to ProteinGym benchmarks.  (Contact: [Courtney A Shearer](../staff))

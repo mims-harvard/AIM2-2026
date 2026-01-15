@@ -23,15 +23,15 @@ timeline:
 schedule:
   - name: 
   - name: Monday
-    events:
-    - name: OH Prof Zitnik
-      start: 12:00 PM
-      end: 1:00 PM
-      location: Countway 309
-    - name: OH Shearer
-      start: 4:00 PM
-      end: 5:00 PM
-      location: Countway 423/424
+#    events:
+#    - name: OH Prof Zitnik
+#      start: 12:00 PM
+#      end: 1:00 PM
+#      location: Countway 309
+#    - name: OH Shearer
+#      start: 4:00 PM
+#      end: 5:00 PM
+#      location: Countway 423/424
   - name: Tuesday
   - name: Wednesday
     events:
