@@ -33,21 +33,21 @@ schedule:
       end: 5:00 PM
       location: Countway 423/424
   - name: Tuesday
-    events:
-    - name: Lecture
-      start: 2:00 PM
-      end: 4:00 PM
-      location: TMEC 128/TMEC227
   - name: Wednesday
-  - name: Thursday
     events:
-      - name: OH Ektefaie
-        start: 1:00 PM
-        end: 2:00 PM
-        location: Countway 423/424
-      - name: OH Huang
-        start: 2:00 PM
-        end: 3:00 PM
-        location: Countway 423/424
+        - name: Lecture
+          start: 1:00 PM
+          end: 3:00 PM
+          location: TMEC227
+  - name: Thursday
+#    events:
+#      - name: OH Ektefaie
+#        start: 1:00 PM
+#        end: 2:00 PM
+#        location: Countway 423/424
+#      - name: OH Huang
+#        start: 2:00 PM
+#        end: 3:00 PM
+#        location: Countway 423/424
   - name: Friday
 ---
