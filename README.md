@@ -1,4 +1,4 @@
-# Artificial Intelligence in Medicine II (BMIF 203 and BMI 702, Spring 2025) 
+# Artificial Intelligence in Medicine II (BMIF 203 and BMI 702, Spring 2026) 
 
 This repository contains the source code for the course website.
 

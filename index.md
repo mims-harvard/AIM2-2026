@@ -9,7 +9,8 @@ description: Artificial Intelligence in Medicine II
 # Artificial Intelligence in Medicine II 
 
 {: .mb-2 }
-Harvard - [BMIF 203](https://dbmi.hms.harvard.edu/education/courses/bmif-203) and [BMI 702](https://dbmi.hms.harvard.edu/education/courses/bmi-702), Spring 2025
+Harvard - [BMIF 203](https://dbmi.hms.harvard.edu/education/courses/bmif-203)
+and [BMI 702](https://dbmi.hms.harvard.edu/education/courses/bmi-702), Spring 2026
 {: .mb-0 .fs-6 .text-grey-dk-000 }
 
 <div>
