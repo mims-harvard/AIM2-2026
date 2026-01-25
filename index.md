@@ -14,7 +14,13 @@ and [BMI 702](https://dbmi.hms.harvard.edu/education/courses/bmi-702), Spring 20
 {: .mb-0 .fs-6 .text-grey-dk-000 }
 
 <div>
-Advances in AI will have a broad and profound impact on science and medicine, offering new approaches to transform medical research and practice. This course provides a comprehensive overview of cutting-edge AI paradigms, including self-supervised learning, generative models, and multimodal techniques that integrate diverse data types. Beyond foundational methods, the course dives into a range of real-world applications in natural language processing, medical image analysis, relational and structure understanding, and longitudinal patient data.
+Advances in AI are reshaping science and medicine, creating new ways to study biology, generate hypotheses, and support clinical decision-making. This course focuses on multimodal, generative, and agentic AI methods, including biomedical foundation models, and what it takes to use them well in medicine. 
+</div>
+<div>
+We will look at the models and architectures behind these systems and how training choices shape their performance. Students will work with real medical and biological data, including clinical language, medical images, longitudinal measurements, and molecular readouts, and will learn how to leverage multimodal datasets. 
+</div>
+<div>
+A core part of the course is evaluation, including how to benchmark models and develop human-AI evaluation loops. We also discuss responsible implementation and what it takes to deploy or use these systems safely in research and clinical settings.
 </div>
 
 #### Faculty Instructor

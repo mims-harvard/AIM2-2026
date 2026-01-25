@@ -23,31 +23,31 @@ timeline:
 schedule:
   - name: 
   - name: Monday
-#    events:
-#    - name: OH Prof Zitnik
-#      start: 12:00 PM
-#      end: 1:00 PM
-#      location: Countway 309
-#    - name: OH Shearer
-#      start: 4:00 PM
-#      end: 5:00 PM
-#      location: Countway 423/424
+    events:
+    - name: OH Baharoon
+      start: 3:30 PM
+      end: 4:30 PM
+      location: Countway 423/424
   - name: Tuesday
+    events:
+      - name: OH Messica
+        start: 1:00 PM
+        end: 2:00 PM
+        location: Countway 423/424
+      - name: OH Goel
+        start: 2:30 PM
+        end: 3:30 PM
+        location: Countway 423/424
   - name: Wednesday
     events:
         - name: Lecture
           start: 1:00 PM
           end: 3:00 PM
-          location: TMEC227
+          location: TMEC 227
+        - name: OH Zitnik
+          start: 4:00 PM
+          end: 5:00 PM
+          location: Countway 309
   - name: Thursday
-#    events:
-#      - name: OH Ektefaie
-#        start: 1:00 PM
-#        end: 2:00 PM
-#        location: Countway 423/424
-#      - name: OH Huang
-#        start: 2:00 PM
-#        end: 3:00 PM
-#        location: Countway 423/424
   - name: Friday
 ---

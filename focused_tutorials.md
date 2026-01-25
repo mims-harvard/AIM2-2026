@@ -16,15 +16,13 @@ description: Artificial Intelligence in Medicine II
 
 ## Overview
 
-The practical tutorials are designed to give you hands-on experience applying AI techniques to real-world healthcare problems. Using open-source datasets, you’ll have the opportunity to work with proven AI applications, from building models to validating their performance and visualizing results. 
+Through the tutorials, you will apply AI methods to healthcare problems using open-source datasets. You will build models, evaluate performance, and visualize results.
 
-Each tutorial is structured to be straightforward and accessible, ensuring that you can dive right in and start experimenting with the code and models. These tutorials cover a range of core AI applications, such as natural language processing, medical image analysis, graph neural networks, generative models, LLMs, biological foundation models, clincial foundation models, providing a practical complement to the theoretical concepts discussed in class. You’ll have the chance to see how the models you’ve learned about work in practice, gaining valuable insight into their behavior, strengths, and limitations.
+Each tutorial is designed to be easy to follow so you can start running the code quickly. The tutorials cover core areas such as natural language processing, medical image analysis, graph neural networks, generative models, LLMs, and biological and clinical foundation models. They complement the lecture material by showing how these methods behave on real data, including where they work well and where they fail.
 
-By working directly with real-world data, you’ll not only strengthen your technical skills but also build a deeper understanding of how to integrate AI into healthcare research. The practical tutorials are designed to prepare you for future projects, whether in academia or industry, by developing essential skills in coding, data analysis, and model evaluation.
+Working with real-world datasets will strengthen your coding and data analysis skills and help you practice model evaluation. The tutorials also support the course project and provide a practical baseline you can reuse in future research.
 
-This hands-on experience will serve as a foundational toolset for your future research as well as additional support for your work in the course project. 
-
-## Tutorial 1: NLP in Medicine
+## Tutorial 1: Introduction to NLP in Medicine
 
 ### Speaker
 {:.no_toc}
@@ -138,6 +136,105 @@ This hands-on experience will serve as a foundational toolset for your future re
 ### Skills Developed
 {:.no_toc}
 
-* Mastery of medical image preprocessing, classification, and segmentation.
+* Understanding medical image preprocessing, classification, and segmentation.
 * Hands-on experience with CNNs and U-Net architectures.
+
+## Tutorial 4: Supervised Fine-Tuning and Reinforcement Learning for LLMs
+
+### Speaker
+{:.no_toc}
+
+[Shvat Messica](../staff)
+
+### Description
+{:.no_toc}
+
+This tutorial introduces fine-tuning of large language models for medical applications through hands-on exercises. Students will learn how to fine-tune models using full-parameter approaches, including reinforcement learning methods such as GRPO, PPO, and DAPO, as well as parameter-efficient techniques such as LoRA. The tutorial covers both the underlying principles and practical implementation, with an emphasis on code-level workflows.
+
+In addition to methods, the tutorial reviews recent research on large language models in medical AI and ends with a discussion of open challenges and directions for future work.
+
+## Tutorial 5: Radiology Report Generation with Multimodal LLMs
+
+### Speaker
+{:.no_toc}
+
+[Mohammed Baharoon](../staff)
+
+### Datasets
+{:.no_toc}
+
+* Paired medical image–report datasets (e.g., chest X-ray datasets with free-text radiology reports).
+
+### Tasks
+{:.no_toc}
+
+* Understanding the Report Generation Task
+	- Overview of radiology report structure (Findings vs. Impression)
+	- Common failure modes: omissions, hallucinations
+	- Why report generation differs from generic image captioning
+* Baseline Models for Report Generation
+	- Implement an image-to-text model using a vision encoder and LLM-based decoder
+* Using Hugging Face Transformers
+	- Learn the Hugging Face Transformers library for model loading, training, and inference
+	- Fine-tune pre-trained Transformer decoders for medical report generation
+* Evaluation of Generated Reports
+	- Apply standard NLP metrics (BLEU, ROUGE, BERTScore)
+	- Analyze qualitative examples where automated metrics fail to reflect clinical quality
+	- Introduce impression-level and finding-level evaluation concepts
+
+### Skills Developed
+{:.no_toc}
+
+* Practical use of the Hugging Face Transformers library for multimodal modeling
+* Building and training radiology report-generation systems
+* Evaluating medical text generation beyond surface-level NLP metrics
+* Understanding clinical constraints in medical AI applications
+
+## Tutorial 6: Multimodal Learning with EHRs (Clinical Events + Notes, Optional Imaging)
+
+### Speaker
+{:.no_toc}
+
+[Rishabh Goel](../staff)
+
+### Datasets
+{:.no_toc}
+
+* MIMIC-IV (structured EHR + de-identified free-text clinical notes) ([Nature](https://www.nature.com/articles/s41597-022-01899-x))
+* Optional imaging add-on: MIMIC-CXR (chest X-rays with free-text radiology reports) or MIMIC-CXR-JPG ([PhysioNet](https://physionet.org/content/mimic-cxr/))
+
+
+### Tasks
+{:.no_toc}
+
+* Cohort + Prediction Setup (Warm-up)
+	- Define a simple cohort (for example, adult ICU stays) and a prediction target (for example, in-hospital mortality or prolonged LOS) using structured MIMIC-IV tables ([PhysioNet](https://physionet.org/content/mimiciv/))
+	- Create a clean train/val/test split at the patient level (avoid leakage)
+* Modality 1: Structured EHR Feature Pipeline
+	- Build time-aligned features from vitals, labs, and interventions (first 24 hours, summary stats, trend features)
+	- Establish a strong baseline model (logistic regression or gradient boosted trees)
+* Modality 2: Clinical Notes Representations
+	- Basic text cleaning and note selection (which note types, what time window)
+	- Create note embeddings (simple baseline: TF-IDF; stronger baseline: pretrained clinical transformer embeddings)
+	- Train a notes-only baseline model
+* Multimodal Fusion Models (Core)
+	- Late fusion baseline: concatenate structured features + note embeddings, train a single classifier
+	- Attention or transformer-based fusion: fuse structured time series representations with note representations
+	- Reproduce the key idea behind a multimodal transformer that combines structured EHR and notes for outcome prediction ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10148371/))
+* Evaluation + What Actually Changes with Multimodality
+	- Compare structured-only vs notes-only vs fused models (AUROC, AUPRC, calibration)
+	- Do a short error analysis: cases where notes add signal, cases where they add noise
+	- Practical discussion: missingness, note availability, and real-world deployment tradeoffs
+* Advanced (Stretch Task): Add Imaging
+	- Use pretrained image embeddings from MIMIC-CXR (or use provided embeddings to save time) and fuse as a third modality ([PhysioNet](https://physionet.org/content/mimic-cxr/))
+	- Ablate: structured + notes vs structured + notes + imaging, and interpret when imaging helps
+
+
+### Skills Developed
+{:.no_toc}
+
+* Building an end-to-end multimodal clinical ML pipeline from raw EHR tables and text ([Nature](https://www.nature.com/articles/s41597-022-01899-x))
+* Representation learning for clinical notes and principled fusion with structured data ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10148371/))
+* Strong experimental practice: leakage control, ablations, calibration, and failure-mode analysis
+* Optional exposure to tri-modal modeling with imaging using MIMIC-CXR ([PhysioNet](https://physionet.org/content/mimic-cxr/))
 

@@ -15,102 +15,67 @@ description: Artificial Intelligence in Medicine II
 {:toc}
 
 
-## Overview
-
-The term project is an exciting opportunity for you to work in small groups and explore an area of AI that you believe could have a major impact on healthcare. This project is designed to foster creativity, collaboration, and critical thinking while allowing you to apply the AI methodologies and concepts you’re learning in class to a real-world challenge. We hope this will be an engaging and rewarding process as you work together to develop your ideas.
-
-- **BMIF 203:** Work in groups of 1-2 students. For exceptions, contact the Course Instructor.  
-- **BMI 702:** Work in groups of 2-3 students. For exceptions, contact the Course Instructor.  
-
 ## Project Components 
 
-The project will be evaluated based on several key components, each designed to assess different aspects of your research and presentation skills. Here’s a breakdown of the major deliverables and their respective weightings toward your final grade:
-- Project Proposal: 10%
-- Mid-Term Project Report & Presentation: 15%
-- Final Project Report & Presentation: 40%
-- Weekly Github Commits: 12%
+- BMIF 203 Students: 
+	* Work in groups of 1-2 students. 
+- BMI 702 Students:
+	* Work in groups of 2-3 students. 
 
-### Project Proposal (10% of the Total Grade, Week 4)
+### Project Proposal (13% of the Total Grade, Week 4)
 
-By the end of Week 4, your group will submit a 2-page project proposal that outlines your chosen research topic, any relevant background, and its potential to impact healthcare using AI. Don’t worry if you’re still working out some details—that’s what this stage is for! Your proposal should present a clear research question or problem, along with your planned approach and any initial thoughts on how AI can be applied to address it.
+By the end of Week 4, your group will submit a 2-page project proposal using the course LaTeX template. The proposal should define a clear research question in medical or biological AI, explain why it matters, and summarize relevant prior work. It should also describe the planned datasets, methods, and evaluation strategy, with concrete milestones for the rest of the semester. We will evaluate proposals on problem formulation, technical soundness, feasibility, and alignment with the course scope.
 
 ### Mid-Term Project Report & Presentation (15% of the Total Grade, Week 8)
 
-Midway through the semester, your group will give a midterm project 
-presentation and submit a report to showcase your progress. This is your 
-chance to share your 
-initial findings, challenges, and next steps, while receiving valuable 
-feedback from your peers and instructors. Presentations will be informal and 
-aimed at helping you progress with your project—so don’t worry if you’re not 
-fully finished yet! We’ll use this session to troubleshoot any difficulties 
-you’re encountering and provide pointers to help guide you through the 
-second half of the project. 
+In Week 8, your group will submit a 4-page midterm report and give a project presentation. The goal is to demonstrate clear progress and to get targeted feedback on the direction of the work.
 
-### Final Project Report & Presentation (40% of the Total Grade, Week 13)
+Your midterm report should include: the problem statement and scope, related work, datasets and preprocessing, methods implemented or developed so far, and results to date. Include quantitative evaluation where possible, along with error analysis and discussion of limitations. If results are not yet strong, explain what you have tried, what did not work, and what you will change.
 
-In the final weeks of the course, you’ll present your completed project in a presentation, followed by a Q&A session. This is your chance to showcase the research and insights you’ve developed throughout the semester.
+Your presentation should summarize the same elements and state specific next steps for the second half of the semester. We will evaluate the midterm on quality of data analysis, progress on method development and implementation, and the depth and breadth of preliminary results.
 
-Additionally, you’ll submit a written detailing your research question, methods, results, and conclusions. We’re setting high standards for this report because we believe in your potential to rise to the challenge. This is a wonderful dress rehearsal for the moment when you’ll need to submit your own research in the future. The report should follow the structure of a formal scientific article, including an abstract, introduction, methodology, results, discussion, and conclusion. There’s no page limit, but we encourage you to be thorough and concise in your exploration and articulation of your findings.
+### Final Project Report & Presentation (50% of the Total Grade, Week 13)
 
-The final presentations and reports are meant to celebrate the hard work you’ve done and prepare you for the professional standards you’ll encounter in your academic career.
+In Week 13, your group will submit a 9-page final report and give a final presentation followed by Q&A. This is the primary outcome for the course and will be evaluated to a high standard.
 
-### Weekly Github Commits (12% of the Total Grade, Weeks 2-13)
+The final report must use the course LaTeX template and follow the structure of a scientific paper. It should clearly state the research problem and why it matters, position the work in the context of prior literature, and describe the data, methods, and experimental design in enough detail for others to reproduce the work. You must report results with appropriate baselines and metrics, include error analysis and ablations where relevant, and discuss limitations and failure modes. Conclude with a clear summary of what you found and what remains open.
 
-To ensure steady progress on your project, each group is required to make weekly commits to a shared GitHub repository from Week 2 through Week 12. These commits should include updates on your code, data analysis, and any other relevant materials related to your project. Regular commits will help you stay organized, document your workflow, and allow instructors to monitor your progress throughout the semester.
+The final presentation should communicate the same story in a focused way: motivation, approach, key results, and takeaways. You should be prepared to answer questions about assumptions, evaluation choices, and how your method behaves under realistic conditions.
 
-## Overleaf Template 
+### Weekly Github Commits (10% of the Total Grade, Weeks 2-13)
 
-This year we have provided you with an Overleaf Template to guide you in 
-your writing process. In it you will find tex files for the proposal, 
-midterm report, and the final report. You can copy it into your account 
-using this link: [Overleaf Project Link](https://www.overleaf.com/project/69441469f368efcf6e2f68be).
+Each group must maintain an active shared GitHub repository from Week 2 through Week 12. You are expected to make regular commits that reflect ongoing work on the project, including code, experiments, data analysis, documentation, and intermediate results.
 
-## What We Hope You’ll Gain
+Commits should show steady development over time, not last-minute uploads. We will evaluate this component based on clarity of commit history and evidence of engagement with the project throughout the semester.
 
-We hope this project will give you a sense of ownership over your learning and the ability to see firsthand how AI can be applied to important challenges in healthcare. Along the way, you’ll sharpen your research skills, collaborate with peers, and gain valuable experience in both giving and receiving feedback. Most importantly, we want you to feel confident and inspired as you work through the complexities of applying AI to real-world medical problems.
+## LaTeX Template 
 
-Remember, this project is about learning and growth, so don’t be afraid to explore new ideas, make mistakes, and ask for help when needed. We’re excited to see where your creativity and hard work will take you!
+This year, we provide an LaTeX template for all written project deliverables. The template includes separate .tex files for the project proposal, midterm report, and final report. You must use this template for all submissions.
 
+You can copy the template into your own Overleaf account using the following link: [Overleaf Project Link](https://www.overleaf.com/project/69441469f368efcf6e2f68be).
 
 
 ## Additional Credit Opportunity: Blog Post or Open-Source Contribution
 
-To further enrich your project experience, you can earn additional credit by either writing a blog post to share your project with the broader AI and healthcare community or contributing to an open-source AI package. These are optional, but they provide a fantastic opportunity to showcase your work and make an impact beyond the classroom.
+Students may earn up to 5% additional credit by completing one optional dissemination activity tied to the course project. This option is intended for teams whose work is mature enough to benefit from broader visibility or reuse beyond the course.
 
-By completing one of these optional tasks, you can earn up to 5% additional credit, and gain visibility for your work.
+Before proceeding, first discuss your plan with the Faculty Instructor. This includes the choice of platform, scope of the contribution, timing, and suitability of the work for public release.
 
-### Blog Post (Optional for Additional Credit)
+### Blog Post
 
-Students who opt to write a blog post can share their project insights with a wider audience, helping others learn from your work.
+A blog post should communicate your project to a broad audience interested in AI, medicine, and biology. 
 
-* Platform: We recommend publishing on Medium or a personal blog. If your post is particularly compelling, we may feature it on the course’s official page.
+Plan for approximately 10 minutes of reading time. The post should include clear visuals, such as figures, diagrams, tables, or simple animations, where they help explain concepts or results. You are encouraged to include external references and pointers to relevant papers, datasets, code repositories, or tools so readers can explore further.
 
-* Content: Your blog post should summarize your research project in an accessible and engaging way. Include:
-	- Overview of the research question and its significance.
-	- Summary of methods and findings.
-	- Key insights and lessons learned.
-	- Code snippets (where relevant) and visualizations that help explain your approach.
+The topic may be introductory or focused on a cutting-edge or emerging area, as long as it is grounded in your course project. The post should explain the research question, why it matters, how you approached the problem, and what you learned, including limitations and open questions where appropriate.
 
-* Length: Aim for a blog post that takes about 5-10 minutes to read.
+### Open-Source Contribution
 
-* Submission: Submit a draft link for review before publishing.
+An open-source contribution is appropriate if your project produces reusable code, models, or tools. This may include releasing a standalone repository or contributing to an existing open-source project. The contribution should be substantive and clearly connected to the technical work of your course project.
 
-### Open-Source Package Contribution (Optional for Additional Credit)
+All code must be clean, documented, and usable by others. This includes a clear README, instructions for installation and use, and sufficient comments to explain design choices. The target repository or framework must be discussed with the instructors in advance. You will submit a link to the repository or pull request along with a short description of your contribution.
 
-If your project involves developing reusable tools or models, consider contributing them to an open-source package (e.g., via GitHub).
-
-* Platform: Publish your code on GitHub or contribute to an existing open-source AI package (e.g., PyTorch, TensorFlow, Hugging Face).
-
-* Documentation: Ensure that your code is well-documented and includes:
-	- ReadMe file explaining what the package does and how to use it.
-	- Instructions for installation and running the code.
-	- Detailed comments within the code to guide users.
-
-* Submission: Submit a pull request (PR) to the repository and provide a link to the PR along with a summary of your contribution.
-
-## Computational Resources 
-
-### Google Colab
+## Google Colab
 
 To support your projects, each student will be provided with a subscription to [Google Colab](https://colab.research.google.com/), which will serve as the primary computational platform for this course. Colab is user-friendly and widely used for developing and running AI models, making it a great tool for collaboration and exploration.
 
@@ -119,9 +84,9 @@ If you have access to additional resources through your lab or institution, you�
 For those using lab-specific tools or software, please ensure that your project is sharable with instructors and classmates. This allows us to evaluate your work and provides opportunities for peer learning. If you’re working with sensitive or restricted data or software, please choose aspects of your project that can be shared openly.
 
 
-## Project Ideas - Open Medical Datasets
+## Biomedical Datasets
 
-For your projects, you will need access to reliable and well-documented datasets that are commonly used in medical research. Below is a curated list of trusted and easily accessible open-source datasets, spanning a variety of medical data types, including imaging, clinical records, and genomics. These datasets will provide a solid foundation for applying AI techniques in healthcare, allowing you to explore real-world challenges and make meaningful contributions through your work.
+Below is a suggested list of well-documented datasets commonly used in medical and biological research. These datasets span multiple modalities, including imaging, clinical records, and genomic or molecular data, and can be used for the course project. The list is not exhaustive. Students may use other datasets as appropriate for their project.
 
 ### Medical Imaging Datasets
 
@@ -248,26 +213,42 @@ For your projects, you will need access to reliable and well-documented datasets
 	- Description: A project aimed at making MRI datasets of the brain freely available to the scientific community.
 	- Link: [OASIS](https://www.oasis-brains.org/)
 
-## Project Ideas - Examples
+## Project Ideas
 
-We expect students to develop research projects aligned with their areas of interest, past experiences, and technical expertise. The goal is to empower you to explore topics that excite you while applying the skills you will learn in this course.
+We provide a list of project ideas to help you get started. This list is not exhaustive. While we list an initial point of contact for each idea, you may discuss your project with any member of the [course staff](../staff). We encourage you to attend office hours to discuss project ideas, get feedback, and troubleshoot technical issues.
 
-We encourage you to attend office hours with the [course staff](../staff) to discuss your ideas, seek feedback, and receive additional guidance. Office hours are a valuable opportunity to refine your project scope and ensure your approach is feasible.
+- **Benchmarking AI Agents for Scientific Tool Use with ToolUniverse**: Use [ToolUniverse](https://aiscientist.tools/) to benchmark AI agents on real scientific tool use across data analysis, simulation, and modeling tasks. Study success rates, failure modes, tool selection errors, and robustness across domains. (Contact: [Marinka Zitnik](../staff))  
 
-To help you get started, we recommend exploring the [list of open medical datasets](#project-ideas---open-medical-datasets). You are welcome to design your project using one or more datasets from this list, which provides a variety of resources suited for medical AI research.
+- **Learning Tool-Use Policies for Multi-Step Scientific Reasoning**: Develop agents that learn when and how to invoke scientific tools from ToolUniverse](https://aiscientist.tools/) to solve multi-step biomedical problems. Analyze trade-offs between autonomous planning, tool chaining, and human-in-the-loop control. (Contact: [Marinka Zitnik](../staff))  
 
-Additionally, we provide a selection of project ideas to spark inspiration. **Please note that this is a non-exhaustive list. Although we list the initial point of contact below, you are welcome to discuss your project idea with any member of the [course staff](../staff).**
+- **Protein Function AI Scientist**: Build an AI agent that predicts protein function by combining sequence, structure, interaction networks, and literature. Evaluate on held-out proteins using precision@k across functional categories, and compare against biological foundation models. Evaluate conditional generation of phenotypic descriptions: given a protein and a predicted function, generate a concise phenotype-level summary and score it against reference descriptions using automated text metrics and manual checks. (Contact: [Marinka Zitnik](../staff))  
 
+- **Neurology AI Scientist**: Develop an AI agent for neurology that reasons over single-cell genomics data. Evaluate on public single-cell datasets by measuring reproducibility across studies (train on one dataset, test on another), recovery of known disease-associated cell types, genes, and pathways, and enrichment against external references such as GWAS loci or curated gene sets. Background: [PROTON](https://www.protonmodel.ai/). (Contact: [Marinka Zitnik](../staff))  
 
-- **Time series representation learning for forecasting and patient outcomes**: Explore time series models to forecast clinical events and classify patient outcomes based on longitudinal data. (Contact: [Marinka Zitnik](../staff))  
-
-- **LLM-based agents for medical and biological data analysis**: Develop large language model-powered agents to analyze and interpret complex medical and biological datasets. (Contact: [Marinka Zitnik](../staff))  
-
-- **Benchmarking LLMs for medical and scientific tasks**: Evaluate the performance of large language models across medical and scientific use cases, identifying strengths and limitations. (Contact: [Marinka Zitnik](../staff))  
+- **Cancer AI Scientist**: Create an AI agent that integrates molecular, cellular, and clinical cancer data to stratify patients and generate testable hypotheses about mechanisms and therapeutic sensitivity. Evaluate on cancer cohorts with outcomes and treatment information (for example TCGA or cBioPortal studies) using endpoints such as overall survival, progression-free survival, response, or toxicity. Report stratification performance with time-to-event metrics (C-index, log-rank between predicted groups). For therapy hypotheses, evaluate whether predicted sensitive groups show higher response rates or improved outcomes under the matched treatments (with appropriate confounding controls). Background: [Medea](https://medea.openscientist.ai/). (Contact: [Marinka Zitnik](../staff))  
+- **Rare Disease AI Scientist**: Develop an AI agent for rare disease drug repurposing to propose candidate therapies and their mechanistic rationale. The agent should produce ranked drug hypotheses with supporting evidence, including target pathways, gene-disease links, and safety or contraindication signals. Evaluate the system on retrospective rare-disease cases with known or clinician-supported treatments, using metrics such as top-k hit rate. Include a clinician review of a blinded subset to score clinical plausibility, and run tests for robustness under incomplete patient information. (Contact: [Marinka Zitnik](../staff))  
 
 - **Integrating EHRs with LLMs for precision medicine**: Combine electronic health records with large language models for personalized healthcare prediction. (Contact: [Marinka Zitnik](../staff))  
 
-- **Geometric deep learning for molecular design and optimization**: Apply geometric deep learning methods to design and optimize molecular structures for drug design. (Contact: [Marinka Zitnik](../staff))  
+- **Geometric Deep Learning for Molecular Design and Optimization**: Apply geometric deep learning methods to design and optimize molecular structures for drug design. (Contact: [Marinka Zitnik](../staff))  
 
-- **Molecular search engines**: Design molecular search engines for efficient retrieval of molecular information across large datasets. (Contact: [Marinka Zitnik](../staff)) 
+- **Molecular Search Engines**: Develop a molecular search engine for efficient retrieval of molecules, proteins, or compounds from large datasets. The system should support chemical structure and natural lanaguge queries by learning unified multimodal representations from sequence, structure, chemical graphs, and annotations. Evaluate performance using benchmark query–target pairs, and targeted cases. (Contact: [Marinka Zitnik](../staff)) 
+
+- **Longitudinal Clinical Reasoning with LLMs**: Explore fine-tuning methods that help large language models reason over longitudinal clinical data for patient-level tasks such as treatment prediction and disease progression modeling. (Contact: [Shvat Messica](../staff)) 
+
+- **Uncertainty-aware LLMs for Medical Tasks**: Advance methods to model uncertainty of medical AI models, such as abstaining, hedging, or requesting additional information when appropriate. (Contact: [Shvat Messica](../staff)) 
+
+- **Multimodal Foundation Models for Electronic Health Records**: Build a model that integrates multiple EHR modalities, including clinical notes, structured data, and medical images, to support  clinical prediction and decision support. (Contact: [Shvat Messica](../staff)) 
+
+- **What Pre-training Method is Optimal for Medical Image Data?**: Self-supervised and contrastive pre-training work well in computer vision, but most methods are developed and ranked on natural images. Prior medical SSL results are hard to compare because studies vary in datasets, architectures, model size, compute, and training time. In this project, students will run a controlled benchmark of modern medical image pre-training methods using matched architectures, datasets, training duration, and compute budgets. They will compare contrastive SSL (SimCLR-style), distillation-based SSL (DINO-style), masked reconstruction or generative methods (MAE-style), joint embedding and predictive approaches, and vision-language pre-training on paired image–report data, then evaluate learned representations on downstream tasks such as disease classification, segmentation, radiology report generation, and visual question answering. (Contact: [Mohammed Baharoon](../staff)) 
+
+- **Can an Autonomous Agent Win a Medical Imaging Competition?**: Students will build an end-to-end agent designed to place first in one selected medical imaging competition by specializing in that competition's data formats, preprocessing, training recipe, evaluation, and submission protocol. The agent must run the full workflow autonomously: data preparation, model training, validation, debugging, and generating submission-ready prediction files. Target competitions may involve classification, segmentation, detection, or generation across modalities such as X-ray, CT, MRI, and pathology. This project requires extensive iteration, since agents may run for long periods to train and evaluate models. Students are expected to iterate weekly and should not plan to complete the work in a short or last-minute window. (Contact: [Mohammed Baharoon](../staff)) 
+
+- **Soft-CLIP for Medical Imaging Using Report-Similarity Targets**: CLIP-style vision-language pre-training treats each image-report pair as a single hard positive, even though many radiology reports share findings and could serve as similar supervision. This project tests a two-stage “soft” approach. Students will first train (or adopt) a baseline CLIP model on paired images and reports, then refine it using pseudo-positives derived from report similarity based on shared positive findings: for each image, the model scores a pool of candidate reports, selects the top K, and learns to align the image with these semantically similar reports, not just the original pair. Students will compare retrieval and transfer to standard CLIP on one or two downstream tasks (e.g., classification or report generation) and study design choices such as how to compute report similarity and how to limit confirmation bias (e.g., mixing in the original report or using confidence thresholds). (Contact: [Mohammed Baharoon](../staff)) 
+
+- **Negation-Aware and Uncertainty-Aware Radiology Report Generation**: Train a vision-text model that generates the Impression section from a chest X-ray using MIMIC-CXR (and CXR-PRO if you use it). Add an objective that penalizes negation errors, such as turning "no pneumothorax" into a positive finding. Add selective generation so the model can abstain or say it lacks confidence when uncertainty is high. Evaluate by extracting clinical findings from generated reports and comparing to the reference, measuring negation accuracy on edited or hard cases, and reporting calibration and coverage–error curves for abstention. Contact: [Rishabh Goel](../staff)) 
+
+- **Shift-Robust ICU Early Warning System**: Identify an ICU prediction task such as deterioration within 6–12 hours, mortality, or a sepsis proxy. Train strong baselines on MIMIC-IV, then test on eICU-CRD to measure the generalization drop across hospitals. Add one or two methods to improve reliability under shift, such as site-level recalibration, importance reweighting, conformal prediction, or drift detection with a "do not deploy" rule. Contact: [Rishabh Goel](../staff)) 
+
+- **Target-Conditioned Molecule Generation with Toxicity Constraints**: Train an activity predictor on ChEMBL and a toxicity predictor on a dataset such as Tox21. Build a generator (VAE, diffusion, or SMILES LLM) that conditions on high predicted activity for a target and low predicted toxicity. Add a simple explanation method to inspect what substructures drive the predictors and whether they match known motifs. Evaluate generation quality (validity, uniqueness, novelty, diversity) and constraint satisfaction (fraction that meet activity and toxicity thresholds). Contact: [Rishabh Goel](../staff)) 
 

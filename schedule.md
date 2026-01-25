@@ -2,7 +2,7 @@
 layout: page
 title: Schedule
 nav_order: 17
-description: Aritificial Inteligence in Medicine II weekly schedule
+description: Artificial Inteligence in Medicine II weekly schedule
 ---
 
 # Weekly Schedule
@@ -13,5 +13,5 @@ description: Aritificial Inteligence in Medicine II weekly schedule
 
 # Location
 
-* Lectures: [Tosteson Medical Education Center (TMEC)](https://g.co/kgs/Ee9Gn6e) - Room 227 (except week 1 in Room 128)
+* Lectures: [Tosteson Medical Education Center (TMEC)](https://g.co/kgs/Ee9Gn6e) - Room 227 
 * Focused Tutorials: TBD

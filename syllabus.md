@@ -15,31 +15,26 @@ description: Artificial Intelligence in Medicine II
 {:toc}
 
 ## About the Course
-You’ve likely encountered artificial intelligence (AI) before, either through your previous work in computer science, machine learning, or applications of AI in healthcare. You may have developed models, processed data, or explored how AI can transform research and medical practice. In this course, we’ll build on that foundation, but we’ll also challenge you to think differently about the role AI plays in the medical field.
 
-Together, we’ll explore not just how AI models are developed, but why they matter in a real-world healthcare context. For instance, how can self-supervised learning or generative models enhance the way we analyze medical images or understand patient records? How do these techniques integrate into clinical workflows, and what are the implications of their use on patient outcomes and ethical decision-making in healthcare?
+Students will learn about cutting-edge AI methods and how they are used in biomedical and clinical settings. We will focus on both the methods and the context in which they are applied. For example, how can self-supervised learning, generative models, and foundation models improve analysis of medical images, patient records, molecular data, and biological systems? How do biological and molecular foundation models support scientific discovery, from understanding disease mechanisms to guiding therapeutic development? How can AI agents assist with reasoning, experimentation, and decision-making in complex biomedical workflows?
 
-We’ll also dive deeply into the process of understanding data—how it’s collected, analyzed, and used in practice. You’ll work hands-on with multimodal data, ranging from natural language to medical imaging, and will develop the skills needed to interpret these data sources effectively, keeping in mind the ethical complexities of AI in healthcare.
+A central theme of the course is data. We will discuss how biomedical and clinical data are collected, cleaned, and analyzed, and what those choices imply. You will work with multimodal data, including text, medical images, and molecular and biological data, and practice interpreting results with attention to uncertainty, bias, and common failure modes.
 
-Throughout the course, you’ll have opportunities to apply what you learn. You will collaborate on research projects, dive into the current literature, and work on practical tutorials that simulate real-world AI applications in medicine. We’ll be thinking about questions like: What makes an AI model interpretable for clinicians? How do we ensure that AI integrates smoothly into medical practice without disrupting care? And how can we be responsible stewards of AI technology in an ethically complex field like medicine?
+You will apply these ideas through papers, tutorials, and a course project. Along the way, we will ask practical questions: What makes a model usable for clinicians or researchers? How should we evaluate performance beyond a single metric? What does it take to deploy an AI system without adding burden or introducing new safety risks?
 
-By the end of this course, you’ll have sharpened your technical skills and deepened your understanding of the challenges and possibilities AI presents in medicine. You’ll not only know how to build and evaluate AI models but also how to think critically about their application in healthcare settings. The skills you gain will be invaluable in contributing to the future of AI-driven healthcare solutions.
+By the end of the course, you will be able to build and evaluate modern AI models for medicine and scientific discovery, and clearly communicate their strengths and limitations. You will also be better prepared to judge when an AI system is appropriate to use, what evidence it needs, and how to develop and deploy it responsibly.
 
 ### Goals
 {:.no_toc}
 
-- Develop a comprehensive understanding of key advancements in AI as applied 
-to medical informatics, including natural language processing, medical image analysis, and the use of relational and longitudinal data.
-- Apply cutting-edge AI methodologies to real-world medical challenges, 
-  gaining hands-on experience in the development, implementation, and evaluation of AI models.
-- Synthesize diverse AI techniques, learning how to integrate multiple data 
-  types—such as text, images, and clinical records—into cohesive solutions for healthcare applications.
-- Reflect on the role of AI in clinical practice, understanding the impact of 
-  AI technologies on both healthcare professionals and patients, while exploring your own potential contributions to the field.
-- Cultivate an appreciation for the ethical, legal, and social dimensions of 
-  AI in healthcare, focusing on building trustworthy AI models that prioritize fairness, interpretability, and patient outcomes.
-- Develop the ability to critically evaluate and adapt AI methods over time, 
-  gaining skills in model monitoring, addressing real-world data challenges, and continuing your learning journey in AI and health informatics beyond the course.
+- Understand major AI methods used with medical and biological data, including natural language processing, medical image analysis, graph-based learning on relational data, and modeling longitudinal data.
+- Use modern AI methods to address biomedical and clinical problems. Build, fine-tune, and evaluate models on real datasets.
+- Integrate multimodal data, including text, images, clinical records, and molecular or biological measurements, to answer research and clinical questions.
+- Learn how biological and molecular foundation models support scientific discovery, from studying disease mechanisms to guiding therapeutic development.
+- Understand how AI systems interact with medical and research workflows, and what makes them usable, safe, and reliable in practice.
+- Evaluate AI models beyond accuracy, including robustness, uncertainty, bias, interpretability, and failure modes.
+- Apply ethical, legal, and social principles to AI in medicine and biology, with attention to privacy, fairness, transparency, and patient impact.
+- Monitor and adapt models over time, handle distribution shifts and real-world data challenges, and develop habits for continued learning beyond the course.
 
 ## Graded Components and Evaluation
 
@@ -47,7 +42,9 @@ Your final grade in this course will be based on a combination of semester-long 
 
 * All submissions related to course project (project proposal, midterm presentation materials, final report, final presentation materials) must be made through Canvas. 
 
-* Weekly reading assessments are pre-class quizzes that open at 9:00am EST on Wednesday and are due at 2:00pm EST on Tuesday (pre-class quizzes close before lectures on Tuesday). Quizzes must be completed in Canvas.
+* For the initial project proposal, midterm project report, and final project report, students must use the LaTeX template provided for this course.
+
+* Weekly reading assessments are pre-class quizzes that open at 3:00pm EST on Wednesday and are due at 1:00pm EST on Wednesday (pre-class quizzes close before lectures on Wednesday). Quizzes must be completed in Canvas.
 
 * Delayed beyond 24 hours of deadline: no credit. In the case of illness/absence, contact the course instructor. We will work with you to make up any missed assignments. 
 
@@ -55,20 +52,21 @@ Your final grade in this course will be based on a combination of semester-long 
 
 | Component                                                      | Percentage | Description                                                                                                                                                                                                                                                  
 |----------------------------------------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-| [Project Proposal](../course_project)                                               | 10%        | A concise proposal (2 pages) outlining your intended project, including objectives, methods, and expected outcomes. Evaluated on clarity, feasibility, and relevance to course themes.                                                                       |      
-| [Github Commits](../course_project)                                               | 12%        | Regular commits to your project repository on GitHub, demonstrating consistent progress and version control throughout the semester.                                                                                                                         |
-| [Midterm Project Report & Presentation](../course_project)                                   | 15%        | A detailed midterm report (4 pages) and presentation summarizing your project’s progress, preliminary results, and next steps. Evaluated on depth of analysis, clarity of communication, and project trajectory. Presentation file submitted through Canvas. 
-| [Final Project Report & Presentation](../course_project)                                           | 50%        | A comprehensive final report (9 pages) and presentation detailing your project’s objectives, methods, results, and conclusions. Evaluated on depth of analysis, clarity of communication, and overall impact. Presentation file submitted through Canvas. 
-| [Weekly Reading Assessments](../syllabus/#weekly-reading-assessments)                                     | 13%        | Completion of weekly assessments following assigned readings, ensuring ongoing engagement and comprehension. 1 point per quiz; there is no quiz for Lecture 1.                                                                                               
+| [Project Proposal](../course_project)                                               | 13%        | A research proposal (2 pages) outlining your intended project, including objectives, overview of related work, description of methods and datasets, and expected results. Evaluated on strength of problem formulation, feasibility, and topic relevance.                                                                       |      
+| [Github Commits](../course_project)                                               | 10%        | Regular commits to your project repository on GitHub to show consistent progress and version control throughout the semester.                                                                                                                         |
+| [Midterm Project Report & Presentation](../course_project)                                   | 15%        | A midterm report (4 pages) and presentation summarizing project’s progress, preliminary results, and next steps. Evaluated on depth of data analysis, progress of method development and implementation, and breadth of preliminary results. Presentation file submitted through Canvas. 
+| [Final Project Report & Presentation](../course_project)                                           | 50%        | A final report (9 pages) and presentation. Evaluated on depth of analysis, quality of overview of related work and problem formulation, quality of data analysis, new methods developed or existing methods implemented, strength of empirical or theoretical results. Presentation file submitted through Canvas. 
+| [Weekly Reading Assessments](../syllabus/#weekly-reading-assessments)                                     | 12%        | Completion of weekly assessments following assigned readings, ensuring ongoing engagement and comprehension. 1 point per quiz; there is no quiz for Lecture 1.                                                                                               
 
 ## Weekly Reading Assessments  
 
-Each week, you’ll be assigned 2-4 articles that explore important topics in medical AI. These readings are essential for building a strong understanding of the concepts we’ll discuss in class.
-After completing the readings, you’ll answer 3-5 short answer questions to reflect on what you’ve learned. These questions are graded on completion, so if you submit thoughtful responses, you’ll receive full credit. You’ll also receive model answers to compare with your own, helping you check your understanding and reinforce the material.
+Each week, you will read 2-4 research articles. These readings provide the foundation for class discussion.
 
-We encourage you to engage meaningfully with these questions, as your responses will guide us in identifying any misunderstood or overlooked concepts. This feedback will be used to tailor our lectures and ensure we’re covering areas that need more clarity.
+After completing the readings, you will answer short-answer questions that ask you to reflect on the main ideas. These responses are graded on completion. Thoughtful, good-faith answers receive full credit. Model answers will be shared so you can check your understanding and identify gaps.
 
-These assessments are designed to help you consolidate your learning and ensure you’re mastering the critical topics each week.
+Your responses help us see which concepts are clear and which need more attention. We will use this feedback to adjust lectures and emphasize topics that benefit from further explanation.
+
+The goal of these assessments is to help you engage with the literature, reinforce core ideas, and keep pace with the material throughout the course.
 
 
 ## Attendance

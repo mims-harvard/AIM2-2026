@@ -2,7 +2,7 @@
 name: Shvat Messica
 role: Staff
 email: shvat_messica@fas.harvard.edu
-website: TBD
+website: 
 photo: shvat_messica.png
-office-hours: TBD
+office-hours: Tuesday, 1:00-2:00pm ET, Countway 423/424
 ---
