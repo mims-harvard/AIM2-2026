@@ -20,7 +20,7 @@ Advances in AI are reshaping science and medicine, creating new ways to study bi
 We will look at the models and architectures behind these systems and how training choices shape their performance. Students will work with real medical and biological data, including clinical language, medical images, longitudinal measurements, and molecular readouts, and will learn how to leverage multimodal datasets. 
 </div>
 <div>
-A core part of the course is evaluation, including how to benchmark models and develop human-AI evaluation loops. We also discuss responsible implementation and what it takes to deploy or use these systems safely in research and clinical settings.
+A core part of the course is evaluation, including how to benchmark models and develop human-AI evaluation loops. We also discuss responsible implementation and what it takes to use these systems in research and clinics.
 </div>
 
 #### Faculty Instructor

@@ -44,7 +44,7 @@ Your final grade in this course will be based on a combination of semester-long 
 
 * For the initial project proposal, midterm project report, and final project report, students must use the LaTeX template provided for this course.
 
-* Weekly reading assessments are pre-class quizzes that open at 3:00pm EST on Wednesday and are due at 1:00pm EST on Wednesday (pre-class quizzes close before lectures on Wednesday). Quizzes must be completed in Canvas.
+* Weekly reading assessments are pre-class quizzes that open at 9:00am EST on Thursday and are due at 1:00pm EST on Wednesday (pre-class quizzes close before lectures on Wednesday). Quizzes must be completed in Canvas.
 
 * Delayed beyond 24 hours of deadline: no credit. In the case of illness/absence, contact the course instructor. We will work with you to make up any missed assignments. 
 
