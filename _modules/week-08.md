@@ -13,7 +13,7 @@ Mar 26
   : Canvas
 
 Mar 27
-: **Course Project**{: .label .label-yellow }[Mid-Term Project Report Due](#)
+: **Course Project**{: .label .label-yellow }[Mid-Term Project Reports Due](#)
   : Canvas
 
 Mar 27

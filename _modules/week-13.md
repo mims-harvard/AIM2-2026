@@ -9,7 +9,7 @@ Apr 29
   : [Slides](#), [Reading List](/AIM2/lectures/week13)
 
 May 1
-: **Course Project**{: .label .label-yellow }[Final Project Report Due](#)
+: **Course Project**{: .label .label-yellow }[Final Project Reports Due](#)
   : Canvas
 
 May 1
