@@ -52,7 +52,7 @@ Commits should show steady development over time, not last-minute uploads. We wi
 
 This year, we provide an LaTeX template for all written project deliverables. The template includes separate .tex files for the project proposal, midterm report, and final report. You must use this template for all submissions.
 
-You can copy the template into your own Overleaf account using the following link: [Overleaf Project Link](https://www.overleaf.com/project/69441469f368efcf6e2f68be).
+You can copy the template into your own Overleaf account using the following link: [Overleaf Project Link](https://www.overleaf.com/read/mkyhmksrbvfr#553f14).
 
 
 ## Additional Credit Opportunity: Blog Post or Open-Source Contribution
