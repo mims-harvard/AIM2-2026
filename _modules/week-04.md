@@ -8,10 +8,10 @@ Feb 18
 : **Lecture**{: .label .label-purple }[AI Agents](/AIM2/lectures/week04)
   : [Slides](#), [Reading List](/AIM2/lectures/week04)
 
-Feb 18
-: **Course Project**{: .label .label-yellow }[Project Proposals Due](#)
-  : Canvas
-
 Feb 19
 : **Quiz**{: .label .label-green }[Week 5 pre-class quiz](#) (due Feb 25)
+  : Canvas
+
+Feb 20
+: **Course Project**{: .label .label-yellow }[Project Proposals Due](#)
   : Canvas
