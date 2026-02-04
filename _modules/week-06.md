@@ -6,7 +6,7 @@ Vision foundation  models. Development and validation of medical imaging interpr
 models, Model robustness and performance across diverse populations. 
 
 Mar 4
-: **Lecture**{: .label .label-purple }[Medical Imaging II](/AIM2/lectures/week06)
+: **Lecture**{: .label .label-purple }[Medical Imaging II](/AIM2/lectures/week06) Guest Lecturer: Dr. Grey Kuling
   : [Slides](#), [Reading List](/AIM2/lectures/week06)
 
 Mar 5

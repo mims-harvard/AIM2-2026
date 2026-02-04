@@ -5,7 +5,7 @@ title: Week 2
 Embeddings and their role in NLP, Transformers and BERT, Clinical BERT, Encoder-only and decoder-only architectures, Medical question-answering, Human-AI evaluation loops.
 
 Feb 4
-: **Lecture**{: .label .label-purple }[NLP II](/AIM2/lectures/week02)
+: **Lecture**{: .label .label-purple }[NLP II](/AIM2/lectures/week02) Guest Lecturer: Dr. Grey Kuling
   : [Slides](#), [Reading List](/AIM2/lectures/week02)
 
 Feb 5
