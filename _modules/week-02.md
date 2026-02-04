@@ -6,7 +6,7 @@ Embeddings and their role in NLP, Transformers and BERT, Clinical BERT, Encoder-
 
 Feb 4
 : **Lecture**{: .label .label-purple }[NLP II](/AIM2/lectures/week02) Guest Lecturer: Dr. Grey Kuling
-  : [Slides](#), [Reading List](/AIM2/lectures/week02)
+  : [Slides](/AIM2/assets/kuling-AIM2-L2.pdf), [Reading List](/AIM2/lectures/week02)
 
 Feb 5
 : **Quiz**{: .label .label-green }[Week 3 pre-class quiz](#) (due Feb 11)
