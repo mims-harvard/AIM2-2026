@@ -44,9 +44,24 @@ The final presentation should communicate the same story in a focused way: motiv
 
 ### Weekly Github Commits (10% of the Total Grade, Weeks 2-13)
 
-Each group must maintain an active shared GitHub repository from Week 2 through Week 12. You are expected to make regular commits that reflect ongoing work on the project, including code, experiments, data analysis, documentation, and intermediate results.
+Each week, your team must demonstrate coding progress by committing to your project GitHub repository. The purpose of this requirement is to keep projects moving steadily and to allow course staff to identify and help resolve issues early.
 
-Commits should show steady development over time, not last-minute uploads. We will evaluate this component based on clarity of commit history and evidence of engagement with the project throughout the semester.
+To receive a Pass in a given week, your team must complete two things by the weekly deadline. First, you must push code to GitHub that represents real progress on the project. This should be at least one meaningful commit or merged pull request that advances the work, and the changes must be visible in the repository rather than existing only on someone’s local machine.
+
+Second, your team must post a short weekly update in GitHub. Create a single GitHub Issue or Discussion in your repository titled **“Week X Update.” The update should include links to the relevant commits or pull requests, a brief summary (one to three bullets) of what changed during the week, a short plan (two to four bullets) for what you intend to work on next week, and any blockers if they are relevant. Keep the update concise; the goal is traceability, not a detailed report.
+
+A meaningful commit is any contribution that clearly moves the project forward. Examples include data loading or preprocessing code, leakage-safe data splits, evaluation or metrics code, baseline model training and evaluation running end-to-end, experiment configuration or logging, bug fixes that unblock training or evaluation, or documentation that enables someone else to run your pipeline (such as a README or setup instructions). Trivial or “empty” commits, weekly updates with no linked code, work done locally without being pushed to GitHub, or collections of unrun notebooks with no reproducible pipeline connection do not count and may receive a Fail.
+
+If your team encounters a legitimate blocker, such as data access issues or a compute outage, you can still receive a Pass by opening the Week X Update, clearly documenting the blocker, and pushing something concrete that maintains momentum (for example, a stubbed pipeline, synthetic-data test, evaluation harness, environment setup, or refactor).
+
+Your project must be hosted in a GitHub repository that teaching staff can view throughout the term. By the end of Week 1, add the following GitHub accounts as collaborators. If the repository is private, you are responsible for ensuring staff have access at all times. Failure to provide access may result in missed credit if submissions cannot be verified.
+
+- Marinka Zitnik: **marinkaz**  
+- Grey Kuling: **gkuling**  
+- Mohammad Baharoon: **MohammedSB**  
+- Shvat Messica: **smessica**  
+- Rishabh Goel: **rishabh297**
+
 
 ## LaTeX Template 
 
