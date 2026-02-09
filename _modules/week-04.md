@@ -2,7 +2,7 @@
 title: Week 4
 ---
 
-Conversational agents, Multi-agent systems, Tool use, Human-AI collaboration strategies, Introduction to training reasoning models with human feedback and soft verifiers.
+Conversational agents, Multi-agent systems, Tool use, Reinforcement learning with human feedback (RLHF), Introduction to training reasoning models with human feedback and soft verifiers.
 
 Feb 18
 : **Lecture**{: .label .label-purple }[AI Agents](/AIM2/lectures/week04)
