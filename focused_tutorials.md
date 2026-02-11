@@ -102,95 +102,7 @@ Working with real-world datasets will strengthen your coding and data analysis s
 * Building and evaluating generative models for healthcare applications.
 * Understanding privacy implications and synthetic data generation.
 
-## Tutorial 3: Medical Image Analysis
-
-### Speaker
-{:.no_toc}
-
-[Dr. Grey Kuling](../staff)
-
-### Datasets
-{:.no_toc}
-
-* Datasets from the Medical Segmentation Decathlon (e.g., liver or brain scans).
-
-### Tasks
-{:.no_toc}
-
-* Image Preprocessing
-	- Load, resize, and normalize medical images using Python libraries like Pillow or OpenCV.
-	- Visualize medical images and perform basic exploratory analysis.
-* Image Classification and Regression
-	- Train a CNN to classify medical images into diagnostic categories (e.g., tumor or non-tumor).
-	- Perform regression analysis to predict risk scores based on image features.
-* Image Segmentation with U-Net
-	- Build and train a U-Net model for segmenting anatomical regions in medical images.
-	- Evaluate segmentation performance using the Dice coefficient and Jaccard index.
-* Experimentation and Model Tracking
-	- Use Weights & Biases to log model performance and compare experiments.
-	- Optimize model performance through hyperparameter tuning.
-* Advanced Segmentation Tasks (Stretch Task)
-	- Perform multi-class segmentation for complex medical images (e.g., segmenting organs and tumors).
-	- Explore using pre-trained models for transfer learning in segmentation tasks.
-
-### Skills Developed
-{:.no_toc}
-
-* Understanding medical image preprocessing, classification, and segmentation.
-* Hands-on experience with CNNs and U-Net architectures.
-
-## Tutorial 4: Supervised Fine-Tuning and Reinforcement Learning for LLMs
-
-### Speaker
-{:.no_toc}
-
-[Shvat Messica](../staff)
-
-### Description
-{:.no_toc}
-
-This tutorial introduces fine-tuning of large language models for medical applications through hands-on exercises. Students will learn how to fine-tune models using full-parameter approaches, including reinforcement learning methods such as GRPO, PPO, and DAPO, as well as parameter-efficient techniques such as LoRA. The tutorial covers both the underlying principles and practical implementation, with an emphasis on code-level workflows.
-
-In addition to methods, the tutorial reviews recent research on large language models in medical AI and ends with a discussion of open challenges and directions for future work.
-
-## Tutorial 5: Radiology Report Generation with Multimodal LLMs
-
-### Speaker
-{:.no_toc}
-
-[Mohammed Baharoon](../staff)
-
-### Datasets
-{:.no_toc}
-
-* Paired medical image–report datasets (e.g., chest X-ray datasets with free-text radiology reports).
-
-### Tasks
-{:.no_toc}
-
-* Understanding the Report Generation Task
-	- Overview of radiology report structure (Findings vs. Impression)
-	- Common failure modes: omissions, hallucinations
-	- Why report generation differs from generic image captioning
-* Baseline Models for Report Generation
-	- Implement an image-to-text model using a vision encoder and LLM-based decoder
-* Using Hugging Face Transformers
-	- Learn the Hugging Face Transformers library for model loading, training, and inference
-	- Fine-tune pre-trained Transformer decoders for medical report generation
-* Evaluation of Generated Reports
-	- Apply standard NLP metrics (BLEU, ROUGE, BERTScore)
-	- Analyze qualitative examples where automated metrics fail to reflect clinical quality
-	- Introduce impression-level and finding-level evaluation concepts
-
-### Skills Developed
-{:.no_toc}
-
-* Practical use of the Hugging Face Transformers library for multimodal modeling
-* Building and training radiology report-generation systems
-* Evaluating medical text generation beyond surface-level NLP metrics
-* Understanding clinical constraints in medical AI applications
-
-## Tutorial 6: Multimodal Learning with EHRs (Clinical Events + Notes, Optional Imaging)
+## Tutorial 3: Multimodal Learning with EHRs (Clinical Events + Notes, Optional Imaging)
 
 ### Speaker
 {:.no_toc}
@@ -237,4 +149,92 @@ In addition to methods, the tutorial reviews recent research on large language m
 * Representation learning for clinical notes and principled fusion with structured data ([PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10148371/))
 * Strong experimental practice: leakage control, ablations, calibration, and failure-mode analysis
 * Optional exposure to tri-modal modeling with imaging using MIMIC-CXR ([PhysioNet](https://physionet.org/content/mimic-cxr/))
+
+## Tutorial 4: Medical Image Analysis
+
+### Speaker
+{:.no_toc}
+
+[Dr. Grey Kuling](../staff)
+
+### Datasets
+{:.no_toc}
+
+* Datasets from the Medical Segmentation Decathlon (e.g., liver or brain scans).
+
+### Tasks
+{:.no_toc}
+
+* Image Preprocessing
+	- Load, resize, and normalize medical images using Python libraries like Pillow or OpenCV.
+	- Visualize medical images and perform basic exploratory analysis.
+* Image Classification and Regression
+	- Train a CNN to classify medical images into diagnostic categories (e.g., tumor or non-tumor).
+	- Perform regression analysis to predict risk scores based on image features.
+* Image Segmentation with U-Net
+	- Build and train a U-Net model for segmenting anatomical regions in medical images.
+	- Evaluate segmentation performance using the Dice coefficient and Jaccard index.
+* Experimentation and Model Tracking
+	- Use Weights & Biases to log model performance and compare experiments.
+	- Optimize model performance through hyperparameter tuning.
+* Advanced Segmentation Tasks (Stretch Task)
+	- Perform multi-class segmentation for complex medical images (e.g., segmenting organs and tumors).
+	- Explore using pre-trained models for transfer learning in segmentation tasks.
+
+### Skills Developed
+{:.no_toc}
+
+* Understanding medical image preprocessing, classification, and segmentation.
+* Hands-on experience with CNNs and U-Net architectures.
+
+## Tutorial 5: Supervised Fine-Tuning and Reinforcement Learning for LLMs
+
+### Speaker
+{:.no_toc}
+
+[Shvat Messica](../staff)
+
+### Description
+{:.no_toc}
+
+This tutorial introduces fine-tuning of large language models for medical applications through hands-on exercises. Students will learn how to fine-tune models using full-parameter approaches, including reinforcement learning methods such as GRPO, PPO, and DAPO, as well as parameter-efficient techniques such as LoRA. The tutorial covers both the underlying principles and practical implementation, with an emphasis on code-level workflows.
+
+In addition to methods, the tutorial reviews recent research on large language models in medical AI and ends with a discussion of open challenges and directions for future work.
+
+## Tutorial 6: Radiology Report Generation with Multimodal LLMs
+
+### Speaker
+{:.no_toc}
+
+[Mohammed Baharoon](../staff)
+
+### Datasets
+{:.no_toc}
+
+* Paired medical image–report datasets (e.g., chest X-ray datasets with free-text radiology reports).
+
+### Tasks
+{:.no_toc}
+
+* Understanding the Report Generation Task
+	- Overview of radiology report structure (Findings vs. Impression)
+	- Common failure modes: omissions, hallucinations
+	- Why report generation differs from generic image captioning
+* Baseline Models for Report Generation
+	- Implement an image-to-text model using a vision encoder and LLM-based decoder
+* Using Hugging Face Transformers
+	- Learn the Hugging Face Transformers library for model loading, training, and inference
+	- Fine-tune pre-trained Transformer decoders for medical report generation
+* Evaluation of Generated Reports
+	- Apply standard NLP metrics (BLEU, ROUGE, BERTScore)
+	- Analyze qualitative examples where automated metrics fail to reflect clinical quality
+	- Introduce impression-level and finding-level evaluation concepts
+
+### Skills Developed
+{:.no_toc}
+
+* Practical use of the Hugging Face Transformers library for multimodal modeling
+* Building and training radiology report-generation systems
+* Evaluating medical text generation beyond surface-level NLP metrics
+* Understanding clinical constraints in medical AI applications
 
