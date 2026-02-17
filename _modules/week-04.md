@@ -6,7 +6,7 @@ Conversational agents, Multi-agent systems, Tool use, Reinforcement learning wit
 
 Feb 18
 : **Lecture**{: .label .label-purple }[AI Agents](/AIM2/lectures/week04)
-  : [Slides](#), [Reading List](/AIM2/lectures/week04)
+  : [Slides](/AIM2/assets/zitnik-AIM2-L4.pdf), [Reading List](/AIM2/lectures/week04)
 
 Feb 19
 : **Quiz**{: .label .label-green }[Week 5 pre-class quiz](#) (due Feb 25)
