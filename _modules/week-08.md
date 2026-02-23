@@ -4,6 +4,10 @@ title: Week 8
 
 Foundations of graph AI, Semi-supervised learning and label diffusion, Graph representation learning, Introduction to graph neural networks (GNNs), Neural message-passing models, Applications in gene function prediction, medical diagnosis, drug combination modeling, and antibiotic discovery.
 
+Mar 23
+: **Course Project**{: .label .label-yellow }[Mid-Term Student Presentations](#)
+  : Canvas
+
 Mar 25
 : **Lecture**{: .label .label-purple }[Graph AI I](/AIM2/lectures/week08)
   : [Slides](#), [Reading List](/AIM2/lectures/week08)
@@ -16,6 +20,4 @@ Mar 27
 : **Course Project**{: .label .label-yellow }[Mid-Term Project Reports Due](#)
   : Canvas
 
-Mar 27
-: **Course Project**{: .label .label-yellow }[Mid-Term Student Presentations](#)
-  : Canvas
+
