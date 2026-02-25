@@ -6,7 +6,7 @@ Understand various types of medical imaging data (radiology, oncology, pathology
 
 Feb 25
 : **Lecture**{: .label .label-purple }[Medical Imaging I](/AIM2/lectures/week05) Guest Lecturer: Dr. Grey Kuling
-  : [Slides](#), [Reading List](/AIM2/lectures/week05)
+  : [Slides](/AIM2/assets/kuling-AIM2-L5.pdf), [Reading List](/AIM2/lectures/week05)
 
 Feb 26
 : **Quiz**{: .label .label-green }[Week 6 pre-class quiz](#) (due Mar 4)
