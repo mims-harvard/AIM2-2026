@@ -2,7 +2,7 @@
 title: Week 1
 ---
 
-Course overview, Introduction to NLP, Clinical NLP, Medical terminology challenges, Concept extraction from EHRs, Clinical trial matching
+Course overview, Introduction to NLP, Clinical NLP, Medical terminology challenges, Concept extraction from EHRs, Clinical trial matching.
 
 Jan 28
 : **Lecture**{: .label .label-purple }[NLP I](/AIM2/lectures/week01)
