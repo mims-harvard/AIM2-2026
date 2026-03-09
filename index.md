@@ -14,7 +14,7 @@ and [BMI 702](https://dbmi.hms.harvard.edu/education/courses/bmi-702), Spring 20
 {: .mb-0 .fs-6 .text-grey-dk-000 }
 
 <div>
-Advances in AI are reshaping science and medicine, creating new ways to study biology, generate hypotheses, and support clinical decision-making. This course focuses on multimodal, generative, and agentic AI methods, including biomedical foundation models, and what it takes to use them well in medicine. 
+Advances in AI are reshaping science and medicine, creating new ways to study biology, generate hypotheses, and support clinical decision-making. This course focuses on multimodal, generative, and agentic AI models. 
 </div>
 <div>
 We will look at the models and architectures behind these systems and how training choices shape their performance. Students will work with real medical and biological data, including clinical language, medical images, longitudinal measurements, and molecular readouts, and will learn how to leverage multimodal datasets. 
