@@ -28,7 +28,7 @@ By the end of Week 4, your group will submit a 2-page project proposal using the
 
 ### Mid-Term Project Report & Presentation (15% of the Total Grade, Week 8)
 
-In Week 8, your group will submit a 4-page midterm report and give a project presentation. The goal is to demonstrate clear progress and to get targeted feedback on the direction of the work.
+In Week 8, your group will **submit a 9-page midterm report** and **give a project presentation.** The goal is to demonstrate clear progress and to get targeted feedback on the direction of the work.
 
 Your midterm report should include: the problem statement and scope, related work, datasets and preprocessing, methods implemented or developed so far, and results to date. Include quantitative evaluation where possible, along with error analysis and discussion of limitations. If results are not yet strong, explain what you have tried, what did not work, and what you will change.
 
@@ -36,7 +36,7 @@ Your presentation should summarize the same elements and state specific next ste
 
 ### Final Project Report & Presentation (50% of the Total Grade, Week 13)
 
-In Week 13, your group will submit a 9-page final report and give a final presentation followed by Q&A. This is the primary outcome for the course and will be evaluated to a high standard.
+In Week 13, your group will **submit a 12-page final report** and **give a final presentation** followed by Q&A. This is the primary outcome for the course and will be evaluated to a high standard.
 
 The final report must use the course LaTeX template and follow the structure of a scientific paper. It should clearly state the research problem and why it matters, position the work in the context of prior literature, and describe the data, methods, and experimental design in enough detail for others to reproduce the work. You must report results with appropriate baselines and metrics, include error analysis and ablations where relevant, and discuss limitations and failure modes. Conclude with a clear summary of what you found and what remains open.
 
