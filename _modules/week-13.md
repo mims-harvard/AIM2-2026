@@ -2,12 +2,11 @@
 title: Week 13
 ---
 
-Regulation of AI algorithms and devices in healthcare, FDA oversight and liability concerns, Prospective clinical trials for AI systems and AI-augmented devices. 
+Disease risk prediction using generative transformers, Time series in healthcare, Longitudinal modeling of personal health datasets, Digital biomarkers and disease progression tracking, Health sensors.
 
 Apr 29
-: **Lecture**{: .label .label-purple }[Ethical and Legal Considerations](/AIM2/lectures/week13)
+: **Lecture**{: .label .label-purple }[Longitudinal AI](/AIM2/lectures/week13)
   : [Slides](#), [Reading List](/AIM2/lectures/week13)
-
 Apr 29
 : **Course Project**{: .label .label-yellow }[Final Student Presentations](#)
   : Canvas
