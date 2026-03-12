@@ -1,11 +1,11 @@
 ---
 layout: page
-title: L12 - Longitudinal AI
-nav_order: 14
+title: L13 - Longitudinal AI
+nav_order: 15
 description: Artificial Intelligence in Medicine II
 ---
 
-# Week 12 - Longitudinal AI
+# Week 13 - Longitudinal AI
 
 ## Required Reading
 

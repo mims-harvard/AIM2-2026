@@ -1,11 +1,11 @@
 ---
 layout: page
-title: L13 - Ethical & Legal
-nav_order: 15
+title: L12 - Ethical & Legal
+nav_order: 14
 description: Artificial Intelligence in Medicine II
 ---
 
-# Week 13 - Ethical & Legal Considerations for Medical AI
+# Week 12 - Ethical & Legal Considerations for Medical AI
 
 ## Required Reading
 
