@@ -10,7 +10,7 @@ Mar 23
 
 Mar 25
 : **Lecture**{: .label .label-purple }[Graph AI I](/AIM2/lectures/week08)
-  : [Slides](#), [Reading List](/AIM2/lectures/week08)
+  : [Slides](/AIM2/assets/zitnik-AIM2-L8.pdf), [Reading List](/AIM2/lectures/week08)
 
 Mar 26
 : **Quiz**{: .label .label-green }[Week 9 pre-class quiz](#) (due Apr 1)
