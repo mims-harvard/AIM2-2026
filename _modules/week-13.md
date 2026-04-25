@@ -6,7 +6,7 @@ Disease risk prediction using generative transformers, Time series in healthcare
 
 Apr 29
 : **Lecture**{: .label .label-purple }[Longitudinal AI](/AIM2/lectures/week13)
-  : [Slides](#), [Reading List](/AIM2/lectures/week13)
+  : [Slides](/AIM2/assets/gerke-AIM2-L13.pdf), [Reading List](/AIM2/lectures/week13)
   
 Apr 29
 : **Course Project**{: .label .label-yellow }[Final Student Presentations](#)
