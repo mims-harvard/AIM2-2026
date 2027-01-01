@@ -17,7 +17,7 @@ title: AIM 2
 tagline: Artificial Intelligence in Medicine II
 description: Artificial Intelligence in Medicine II
 author: Marinka Zitnik
-baseurl: '/AIM2-2026' # the subpath of your site, e.g. /blog
+baseurl: '/AIM2' # the subpath of your site, e.g. /blog
 url: 'https://zitniklab.hms.harvard.edu' # the base hostname & protocol for your site, e.g. http://example.com
 exclude: ["Gemfile", "Gemfile.lock", "LICENSE"]
 
